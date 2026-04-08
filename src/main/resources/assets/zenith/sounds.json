@@ -1,0 +1,8 @@
+{
+  "hitsound.moan1":    { "sounds": [{"name": "zenith:moan1"}] },
+  "hitsound.moan2":    { "sounds": [{"name": "zenith:moan2"}] },
+  "hitsound.moan3":    { "sounds": [{"name": "zenith:moan3"}] },
+  "hitsound.moan4":    { "sounds": [{"name": "zenith:moan4"}] },
+  "hitsound.metallic": { "sounds": [{"name": "zenith:metallic"}] },
+  "hitsound.crime":    { "sounds": [{"name": "zenith:crime"}] }
+}
